@@ -1,0 +1,1 @@
+Este trabajo es el cumulo de conociminetos aplicados a un pequeño proyecto que se realizo de manera rapida y con ciertas restriciones tecnologica, para de esta manera generar una difcultad en su elaboración.
