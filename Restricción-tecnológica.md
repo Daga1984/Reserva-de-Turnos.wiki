@@ -34,6 +34,6 @@ No hay conexión con ningún sistema de almacenamiento remoto.
 5. Uso limitado de librerías externas (opcional)
 Para este parcial, probablemente no se permite importar librerías externas como jQuery o Bootstrap vía CDN.
 
-****Cumplido**: El CSS y JS son propios y están escritos directamente sin dependencias.
+**Cumplido**: El CSS y JS son propios y están escritos directamente sin dependencias.
 
  
